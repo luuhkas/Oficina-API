@@ -1,0 +1,14 @@
+.DS_Store
+.vscode/
+.idea/
+
+# Java / Maven
+target/
+*.class
+
+# Logs
+*.log
+
+# Local environment files
+.env
+.env.*
